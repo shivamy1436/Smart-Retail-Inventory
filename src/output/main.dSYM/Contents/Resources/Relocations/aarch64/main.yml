@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/shivamyadav/Smart-Retail-Inventory/src/output/main'
+relocations:     []
+...

@@ -1,0 +1,3 @@
+SKU102 Apparel_Denim_Jeans 12 15 45.0 5.2
+SKU889 Electronics_Wireless_Mouse 40 10 25.0 2.1
+SKU401 Home_Smart_LED_Bulb 2 20 15.0 8.5
